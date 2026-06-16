@@ -1,0 +1,13 @@
+Data/
+ARCHIVE/
+*.csv
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
